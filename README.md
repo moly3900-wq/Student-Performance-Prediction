@@ -1,23 +1,15 @@
-# Student Performance Prediction (IBM PBEL Project)
+# Student Performance Prediction  
+**IBM PBEL Project**  
 
-Predicts final grade (G3) using Machine Learning.
+Predicts final grade (G3) using ML.  
 
-## Dataset
-- `student-mat.csv` (395 students, 33 features)
-- Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/320)
+**Best Model:** Random Forest (R² = 0.854)  
+**Dataset:** `student-mat.csv` (UCI)  
 
-## Models Used
-- Linear Regression
-- Random Forest (Best: R² = 0.854)
-- XGBoost
+**Files Included:**  
+- Notebook  
+- PPT  
+- Charts  
+- Saved Model  
 
-## Files
-- `student_prediction.ipynb` → Full ML Pipeline
-- `Student_Performance_PPT.pptx` → Presentation
-- `model_comparison.png` → Results Chart
-- `best_student_grade_model.joblib` → Saved Model
-
-## How to Run
-```bash
-pip install pandas scikit-learn xgboost matplotlib seaborn joblib
-jupyter notebook student_prediction.ipynb
+**GitHub:** https://github.com/moly3900-wq/Student-Performance-Prediction  
